@@ -1,0 +1,10 @@
+# Copie para terraform.tfvars (ignorado pelo git) e ajuste.
+budget_email     = "voce@example.com"   # recebe alertas de custo e, por padrao, os alertas da estacao
+budget_limit_usd = 30
+
+# Opcionais
+# aws_profile                  = "meu-perfil"
+# owner                        = "seu-nome"
+# devices                      = ["estacao-01", "estacao-02"]
+# iam_role_suffix              = ""
+# iam_permissions_boundary_arn = null

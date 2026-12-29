@@ -1,0 +1,50 @@
+# --- Segredos do firmware (Wi-Fi, certificados) ---
+firmware/**/secrets.h
+
+# --- Certificados e chaves do IoT Core (gerados no Passo 2) ---
+*.pem
+*.pem.crt
+*.pem.key
+*.key
+*.crt
+certs/
+
+# --- Terraform ---
+# Estado local: contem IDs e, no Passo 2, a chave privada do certificado.
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+# Zips das Lambdas gerados pelo provider archive
+**/.build/
+# Valores por ambiente (e-mail etc.). Versionamos so o exemplo.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# --- Python (simulador, Flink, Lambdas) ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+
+# --- Arduino / PlatformIO ---
+.pio/
+build/
+
+# --- Editor / SO ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jars de conectores do Flink (baixados por scripts/fetch-flink-deps.ps1)
+flink/**/lib/*.jar
